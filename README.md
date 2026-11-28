@@ -1,5 +1,10 @@
 # Veriden Tahmine — Diyabet Hastalığı İlerleme Skoru
 
+## Proje erişim bağlantıları
+- **GitHub kaynak kod deposu:** https://github.com/cembszgn/veriden-tahmine
+- **Notebook (GitHub):** https://github.com/cembszgn/veriden-tahmine/blob/main/veriden_tahmine_projesi.ipynb
+- **Google Colab:** https://colab.research.google.com/github/cembszgn/veriden-tahmine/blob/main/veriden_tahmine_projesi.ipynb
+
 ## İçerik
 - `veri_seti.csv`: 442 satır, 3 özellik ve 1 hedef
 - `veri_sozlugu.csv`: sütun açıklamaları
